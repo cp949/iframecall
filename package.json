@@ -18,13 +18,13 @@
   },
   "devDependencies": {
     "@release-it/keep-a-changelog": "8.0.1",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
-    "release-it": "21.2.0",
-    "turbo": "^2.11.14",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "release-it": "21.3.0",
+    "turbo": "^2.11.17",
     "typescript": "6.0.3"
   },
-  "packageManager": "pnpm@11.27.1",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=22.13.0"
   }
