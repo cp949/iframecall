@@ -13,22 +13,10 @@ remove_path() {
   fi
 }
 
-for name in node_modules .turbo .next dist build out coverage; do
-  remove_path "$ROOT_DIR/$name"
-done
-
-for app_dir in "$ROOT_DIR"/demo; do
-  [ -d "$app_dir" ] || continue
+for workspace_dir in "$ROOT_DIR" "$ROOT_DIR"/apps/* "$ROOT_DIR"/packages/*; do
+  [ -d "$workspace_dir" ] && [ ! -L "$workspace_dir" ] || continue
 
   for name in node_modules .turbo .next dist build out coverage; do
-    remove_path "$app_dir/$name"
-  done
-done
-
-for package_dir in "$ROOT_DIR"/packages/*; do
-  [ -d "$package_dir" ] || continue
-
-  for name in node_modules .turbo .next dist build out coverage; do
-    remove_path "$package_dir/$name"
+    remove_path "$workspace_dir/$name"
   done
 done
