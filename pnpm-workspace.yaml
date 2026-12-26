@@ -5,6 +5,9 @@ packages:
 allowBuilds:
   esbuild: true
 
+minimumReleaseAgeExclude:
+  - tsdown@0.23.13
+
 overrides:
   basic-ftp: 6.2.6
   esbuild: 0.28.1

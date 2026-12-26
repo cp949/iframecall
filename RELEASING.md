@@ -10,7 +10,7 @@
 
 ## 전제 조건
 
-- 루트에서 Node.js `>=22.13.0`과 pnpm `12.30.1`을 사용한다.
+- 루트에서 Node.js `>=22.13.0`과 pnpm `12.31.0`을 사용한다.
 - npm registry, 로그인, `@cp949` scope 배포 권한을 확인한다.
 - 배포 대상 코드를 커밋하고 작업 트리를 깨끗하게 유지한다. release-it이 dirty working tree에서 중단한다.
 - 현재 branch에 upstream이 있고 `origin` push 권한이 있어야 한다.
